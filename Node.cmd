@@ -1,38 +1,55 @@
-:: Node is a JavaScript runtime built on Chrome's V8 JavaScript engine. 
-:: It allows developers to run JavaScript code on the server side, enabling the creation of scalable and high-performance web applications.
-:: It has a rich ecosystem of libraries and modules available through npm (Node Package Manager), which simplifies the development process.
+@echo off
+:: ============================================================================
+:: Node.js & NPM (Node Package Manager) Overview
+:: ============================================================================
+::
+:: Node.js:
+::   - A JavaScript runtime built on Chrome's V8 JavaScript engine.
+::   - Allows developers to run JavaScript on the server side to build
+::     scalable, high-performance web applications.
+::   - Features a rich ecosystem of libraries and modules via npm, which
+::     simplifies the development process.
+::
+:: NPM (Node Package Manager):
+::   - The default package manager for JavaScript, bundled with Node.js.
+::   - Allows developers to easily install, share, and manage project
+::     dependencies.
 
-
-:: NPM
-:: It is a package manager for JavaScript that comes bundled with Node.js. 
-:: It allows developers to easily install, share, and manage dependencies for their projects.
-
+:: ----------------------------------------------------------------------------
 :: Step 1: Install Node.js and NPM
-:: Installation of Node.js and NPM can be done from the official Node.js website (https:::nodejs.org/).
+:: ----------------------------------------------------------------------------
+:: Download and install from the official website: https://nodejs.org/
 
-:: Help to check the installed version of Node.js
-node --version 
-:: Help to check the installed version of NPM
-npm --version  
+:: Check the installed version of Node.js
+node --version
 
+:: Check the installed version of NPM
+npm --version
 
-:: Step 2: Initialize a new Node.js project
-
-:: To create a new Node.js project, navigate to your project directory in the terminal and run the following command:
+:: ----------------------------------------------------------------------------
+:: Step 2: Initialize a New Node.js Project
+:: ----------------------------------------------------------------------------
+:: Navigate to your project directory in the terminal and run:
 npm init
-:: Quickly create a package.json file with default settings by using:
+
+:: Or quickly generate a package.json file with default settings:
 npm init -y
 
-:: Step 3: Install dependencies
-:: To install a dependency, use the following command:
-:: npm install <package-name> 
+:: ----------------------------------------------------------------------------
+:: Step 3: Install Dependencies
+:: ----------------------------------------------------------------------------
+:: Syntax: npm install <package-name>
 npm install express
 
-:: INFO: All packages installed using npm are saved in the node_modules directory, and their details are recorded in the package.json file.
-:: INFO: We only Ship the package.json file to production, not the node_modules directory. 
-:: INFO: The node_modules directory can be recreated by running npm install in the project directory.
+:: [INFO] Key Dependency Notes:
+::   1. Installed packages are saved in the "node_modules" directory, and
+::      their metadata is recorded in "package.json".
+::   2. Only ship "package.json" (not "node_modules") to production or Git.
+::   3. Recreate "node_modules" anytime by running "npm install" in the
+::      project directory.
 
-Step 4: Uninstall dependencies
-:: To uninstall a dependency, use the following command:
-:: npm uninstall <package-name>
+:: ----------------------------------------------------------------------------
+:: Step 4: Uninstall Dependencies
+:: ----------------------------------------------------------------------------
+:: Syntax: npm uninstall <package-name>
 npm uninstall express
