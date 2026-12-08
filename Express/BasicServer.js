@@ -1,5 +1,5 @@
 // Step 1: Need to install Express usaing node package manager (npm) or yarn
-// CMD: npm install express
+// CMD: npm install express or npm i express
 
 
 // Step 2: Import the express module
