@@ -15,7 +15,10 @@ A collection of notes, practice scripts, projects, and coding tips covering **Ja
 MERN-Nextjs-Javascript/
 ├── README.md
 ├── javascript/
-├── mern/
-├── nextjs/
-├── tips-and-tricks/
+├── Express/
+├── EJS/
+├── MongoDB/
+├── React/
+├── Nextjs/
+├── Tips-and-tricks/
 └── Node/
