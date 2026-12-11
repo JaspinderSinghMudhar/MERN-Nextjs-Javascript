@@ -1,0 +1,28 @@
+// EJS lets you embed JavaScript logic directly in HTML templates, similar to PHP.
+<!-- ------------------------------------------------------------------------- -->
+
+<!-- Display a variable using EJS's escaped-output tag: <%= %>. -->
+<!-- Example: res.render('profile', {username:'Jassi'}) -->
+<p><%= username %></p>
+
+
+<!-- Display a greeting based on the user's login status. -->
+<!-- Example: res.render('profile', {username:'Jassi', isLoggedIn:ture}) -->
+<div>
+  <% if (isLoggedIn) { %>
+    <h3>Welcome back, <%= username %></h3>
+  <% } else { %>
+    <h3>Welcome, guest</h3>
+  <% } %>
+</div>
+
+
+
+<!-- Loops -->
+<!-- Example: res.render('profile', { items: ['Apple', 'Banana', 'Cherry', 'Mango', 'Orange'] }) -->
+<ul>
+  <% for (const item of items) { %>
+    <li><%= item %></li>
+  <% } %>
+</ul>
+

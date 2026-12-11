@@ -1,13 +1,13 @@
-// This Contain a basic of how EJS work with Express
+// This file contains the basics of using EJS with Express.
 
-// Installing 
-npm i ejs
+// Installation:
+// npm i ejs
 
-// File Extention 
-home.ejs
+// File extension:
+// home.ejs
 
-// All EJS files are Stored inside views folder
-/views/home.ejs
+// All EJS files are stored in the views folder:
+// /views/home.ejs
 
 
-
+// EJS lets you embed JavaScript logic directly in HTML templates, similar to PHP.
