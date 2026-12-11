@@ -1,5 +1,9 @@
 # Next Js File Struture
+<<<<<<< HEAD
 ```text
+=======
+
+>>>>>>> 82124060361f27c5bf990827768e6b2200c5c56e
 my-nextjs-app/
 ├── public/                 # Static assets (images, fonts, icons) served from /
 ├── src/                    # Optional source wrapper
