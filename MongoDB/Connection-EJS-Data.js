@@ -21,6 +21,8 @@ app.get('/blog', async (req, res) => {
     // Retrieve matching documents.
     .toArray();
     // Convert the documents into a JavaScript array.
+    await client.close();
+    // Close the MongoDB client connection.
   res.render('blog', { blog: data });
   // Pass the retrieved documents to the blog view.
 })
