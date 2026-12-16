@@ -4,6 +4,8 @@ MongoDB is a NoSQL database that stores data in BSON format. BSON is a binary re
 
 ## Installation
 
+npm i mongodb 
+
 Download and install MongoDB Community Server from the official MongoDB website.
 
 You can use MongoDB tools and extensions to view and manage data through a graphical interface, including:
