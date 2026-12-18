@@ -17,25 +17,18 @@ await client.connect();
 // MongoDB Shell
 // ------------------------------------------------
 // Create a single entry
-await db.student.insertOne({
-    "name":"Jaspinder Singh",
-    "Course":"MongoDB"
-})
+db.student.insertOne({"name":"Jaspinder Singh","Course":"MongoDB"})
 // Create multiple entries
-await db.student.insertMany([
-    {"name":"Jaspinder Singh","Course":"MongoDB"},
-    {"name":"Dev","Course":"MongoDB"}
-])
+db.student.insertMany([{"name":"Jaspinder Singh","Course":"MongoDB"},{"name":"Dev","Course":"MongoDB"}])
+
 
 // MongoDB Node.js Driver
 // ------------------------------------------------
 // Create a single entry
-await db.collection('student').insertOne({
-    "name":"Jaspinder Singh",
-    "Course":"MongoDB"
-})
+await db.collection('student').insertOne({"name":"Jaspinder Singh","Course":"MongoDB"})
 // Create multiple entries
-await db.collection('student').insertMany([
-    {"name":"Jaspinder Singh","Course":"MongoDB"},
-    {"name":"Dev","Course":"MongoDB"}
-])
+await db.collection('student').insertMany([{"name":"Jaspinder Singh","Course":"MongoDB"},{"name":"Dev","Course":"MongoDB"}])
+
+
+
+
