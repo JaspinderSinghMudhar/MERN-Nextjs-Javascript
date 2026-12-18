@@ -16,19 +16,17 @@ await client.connect();
 
 // MongoDB Shell
 // ------------------------------------------------
-// Create a single entry
-db.student.insertOne({"name":"Jaspinder Singh","Course":"MongoDB"})
-// Create multiple entries
-db.student.insertMany([{"name":"Jaspinder Singh","Course":"MongoDB"},{"name":"Dev","Course":"MongoDB"}])
+// Reading a single Entry
+db.student.findOne({name:'Jassi'}) // Output only first entry it finds based on the provide query
+// Reading multiple entries
+db.student.find({}, {name:'Jassi'}) // Output all entries it finds based on the provide query
 
 
 // MongoDB Node.js Driver
 // ------------------------------------------------
-// Create a single entry
-await db.collection('student').insertOne({"name":"Jaspinder Singh","Course":"MongoDB"})
-// Create multiple entries
-await db.collection('student').insertMany([{"name":"Jaspinder Singh","Course":"MongoDB"},{"name":"Dev","Course":"MongoDB"}])
-
-
+// Reading a single Entry
+await db.collection('student').findOne({name:'Jassi'}) // Output only first entry it finds based on the provide query
+// Reading multiple entries
+await db.collection('student').find({}, {name:'Jassi'}) // Output all entries it finds based on the provide query
 
 
