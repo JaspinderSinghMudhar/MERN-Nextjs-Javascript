@@ -20,7 +20,7 @@ await client.connect();
 db.student.findOne({name:'Jassi'}) // Output only first entry it finds based on the provide query
 // Reading multiple entries
 db.student.find({}, {name:'Jassi'}) // Output all entries it finds based on the provide query
-db.student.find({},{_id:0, name:1, age:1})
+db.student.find({}) // Output all entries with full data
 
 
 // MongoDB Node.js Driver
@@ -29,5 +29,6 @@ db.student.find({},{_id:0, name:1, age:1})
 await db.collection('student').findOne({name:'Jassi'}) // Output only first entry it finds based on the provide query
 // Reading multiple entries
 await db.collection('student').find({}, {name:'Jassi'}) // Output all entries it finds based on the provide query
+await db.collection('student').find({}) // Output all entries with full data
 
 
