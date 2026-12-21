@@ -35,7 +35,3 @@ await db.collection("student").find({}, {name:1, age:1})
 // 0 == False 
 // 1 == True
 
-
-// // Returns users sorted by age from oldest to youngest
-// -1 == Sorting Numbers 
-db.users.find().sort({ age: -1 })
