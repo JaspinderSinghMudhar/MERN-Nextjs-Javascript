@@ -14,7 +14,6 @@ await client.connect();
   const db = await client.db("school")
 
 
-
 // This will display the only 3 results from the DB
 await db.collection("student").find().limit(3).toArray();
 

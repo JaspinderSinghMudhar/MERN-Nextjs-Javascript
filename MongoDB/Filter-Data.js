@@ -17,13 +17,13 @@ await client.connect();
 
 
 // This will display the entire table   
-await db.collection("student").find({})
+await db.collection("student").find({}).toArray();
 
 // This will filter out data based on the parameters we setup
 // ----------------------------------------------------------
 
 // This will display only the data with name only (Helpfull in limited data Display)
-await db.collection("student").find({}, {name:1})
+await db.collection("student").find({}, {name:1}).toArray();
 // {
 //   _id: ObjectId('6af291ffbfd3502542838c6b'),
 //   Name: 'Manpreet kaur'
@@ -31,7 +31,7 @@ await db.collection("student").find({}, {name:1})
 
 
 // This will display only the data with name and email
-await db.collection("student").find({}, {name:1, age:1})
+await db.collection("student").find({}, {name:1, age:1}).toArray();
 // 0 == False 
 // 1 == True
 

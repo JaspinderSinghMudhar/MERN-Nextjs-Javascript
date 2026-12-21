@@ -28,7 +28,6 @@ db.student.find({}) // Output all entries with full data
 // Reading a single Entry
 await db.collection('student').findOne({name:'Jassi'}) // Output only first entry it finds based on the provide query
 // Reading multiple entries
-await db.collection('student').find({}, {name:'Jassi'}) // Output all entries it finds based on the provide query
-await db.collection('student').find({}) // Output all entries with full data
-
-
+// .toArray(); will convert the List of Json objects onto a Javascript Array
+await db.collection('student').find({}, {name:'Jassi'}).toArray(); // Output all entries it finds based on the provide query
+await db.collection('student').find({}).toArray(); // Output all entries with full data
