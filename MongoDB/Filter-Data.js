@@ -30,8 +30,28 @@ await db.collection("student").find({}, {name:1}).toArray();
 // }
 
 
+/*
++--------------+---------+--------+-----------------+---------------------------------------------+
+
+| Operator     | MongoDB | Binary | JS Equiv.       | Example Query                               |
++--------------+---------+--------+-----------------+---------------------------------------------+
+| In array     | $in     | 1      | arr.includes()  | { status: { $in: ['active', 'pending'] } }  |
+| Not in array | $nin    | 0      | !arr.includes() | { status: { $nin: ['banned', 'deleted'] } } |
++--------------+---------+--------+-----------------+---------------------------------------------+
+*/
+
 // This will display only the data with name and email
 await db.collection("student").find({}, {name:1, age:1}).toArray();
 // 0 == False 
 // 1 == True
+
+// ----- OR ---------
+
+// This will display only the data which contain the name eqaul to DBMS OR SQL
+await db.collection("student").find({course:{$in:["DBMS", "SQL"]}}).toArray();
+// $in == In Array 
+
+// This will display only the data which not contain the name eqaul to DBMS OR SQL
+await db.collection("student").find({course:{$nin:["DBMS", "SQL"]}}).toArray();
+// $nin == Not in Array
 
