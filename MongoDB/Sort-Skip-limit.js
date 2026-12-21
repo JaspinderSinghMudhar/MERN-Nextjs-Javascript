@@ -15,3 +15,19 @@ await db.collection('student').find().sort({ _id: 1 }).skip(3).limit(3)
 // By Passing second Object we limit the data payload
 await db.collection('student').find({ role: "Sport" },{ _id: 0, name: 1, email: 1 }).limit(3).toArray();
 // The query above returns up to three students with the role "Sport", including only their name and email fields.
+
+
+
+// --------------------------------------------------------
+
+// Express Example 
+app.get('/api/featured-products', async (req, res) => {
+  try {
+    const products = await Product.find({ inStock: true })
+      .sort({ salesCount: -1 })
+      .limit(3);
+    res.json(products);
+  } catch (err) {
+    res.status(500).json({ error: err.message });
+  }
+});
