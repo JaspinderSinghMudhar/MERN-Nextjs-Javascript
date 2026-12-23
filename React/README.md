@@ -46,3 +46,8 @@ my-react-app/
 Keep components and folders organized around the needs of your app;
 folders such as `pages/`, `hooks/`, and `services/` are optional conventions, not React requirements.
 
+## React Notes
+
+- Use `className` instead of `class` when adding CSS classes to JSX elements.
+- Use the VS Code extension **ES7+ React/Redux/React-Native snippets** for React code snippets.
+
