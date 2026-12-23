@@ -45,3 +45,4 @@ my-react-app/
 `src/` is where most application code lives. 
 Keep components and folders organized around the needs of your app;
 folders such as `pages/`, `hooks/`, and `services/` are optional conventions, not React requirements.
+
