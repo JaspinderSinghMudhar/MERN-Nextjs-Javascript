@@ -8,7 +8,7 @@ with `@apply` in two places: a regular CSS file or a CSS Module.
 - **Regular CSS:** use a `.css` file for classes available across your app.
 - **CSS Module:** use a `.module.css` file for classes scoped to a component.
 
-## Install Tailwind in a React + Vite project
+## [Install Tailwind in a React + Vite project](https://tailwindcss.com/docs/installation/using-vite)
 
 If you do not have a project yet, create one:
 
@@ -43,7 +43,8 @@ export default defineConfig({
 
 ### Load Tailwind's CSS
 
-Put this in your main CSS file, usually `src/index.css`:
+Use Tailwind's [`@import` directive](https://tailwindcss.com/docs/functions-and-directives#import-directive)
+in your main CSS file, usually `src/index.css`:
 
 ```css
 @import "tailwindcss"; /* Loads Tailwind and its utility classes. */
@@ -61,7 +62,7 @@ Start the app:
 npm run dev
 ```
 
-## Use `@apply` in a regular CSS file
+## Use [`@apply`](https://tailwindcss.com/docs/functions-and-directives#apply-directive) in a regular CSS file
 
 `@apply` puts Tailwind utility styles inside your own CSS class:
 
@@ -84,8 +85,12 @@ React uses `className` to apply the CSS class.
 
 ## Use `@apply` in a CSS Module
 
-For a CSS Module, add `@reference` so Tailwind knows which utilities are
-available. Here the module is in `src/components/`, and `index.css` is in `src/`:
+For a CSS Module, add Tailwind's
+[`@reference` directive](https://tailwindcss.com/docs/functions-and-directives#reference-directive)
+so Tailwind knows which utilities are available. Here the module is in
+`src/components/`, and `index.css` is in `src/`. See the
+[Vite CSS Modules guide](https://vite.dev/guide/features.html#css-modules)
+for more about CSS Modules.
 
 ```css
 /* src/components/Button.module.css */
@@ -114,5 +119,6 @@ import styles from "./Button.module.css";
 `@reference` so Tailwind can find its utilities. This guide uses Tailwind v4;
 older tutorials may show different setup steps.
 
-See the [official Tailwind Vite guide](https://tailwindcss.com/docs/installation/using-vite)
+See the official [Tailwind Vite installation guide](https://tailwindcss.com/docs/installation/using-vite)
+and [Tailwind CSS directives reference](https://tailwindcss.com/docs/functions-and-directives)
 for the latest details.
