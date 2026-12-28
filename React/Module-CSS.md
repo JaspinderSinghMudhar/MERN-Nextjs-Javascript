@@ -52,7 +52,7 @@ Put this in your main CSS file, usually `src/index.css`:
 Make sure your entry file, usually `src/main.jsx`, imports that CSS file:
 
 ```js
-import "./index.css"; // Loads the CSS into your app.
+import "./index.css"; // Loads the CSS into the app.
 ```
 
 Start the app:
