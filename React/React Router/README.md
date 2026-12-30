@@ -105,3 +105,36 @@ matching route, and `Route` connects a path to the React element to display.
 Keep page components and route definitions in `src/App.jsx` for a small app.
 As it grows, move pages into files such as `src/pages/About.jsx` and import
 them into the file where the routes are declared.
+
+## Separate small examples
+
+Each file below is a separate, small app example. Copy **one** file into your
+React app's `src` folder, then import and render its default component in
+`src/main.jsx`. Do not render multiple examples at once because each one has
+its own `BrowserRouter`.
+
+| File | What it shows |
+| --- | --- |
+| [01-BasicRoutes.jsx](./01-BasicRoutes.jsx) | Two pages, links, and a not-found page |
+| [02-DynamicRoute.jsx](./02-DynamicRoute.jsx) | Reading a changing value from the URL |
+| [03-NestedRoutes.jsx](./03-NestedRoutes.jsx) | Child pages rendered inside a parent page |
+| [04-NavigateAfterAction.jsx](./04-NavigateAfterAction.jsx) | Going to another page after a button click |
+
+For example, after copying `01-BasicRoutes.jsx` into `src`, use this in
+`src/main.jsx`:
+
+```jsx
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
+import BasicRoutes from "./01-BasicRoutes.jsx";
+
+createRoot(document.getElementById("root")).render(
+  <StrictMode>
+    <BasicRoutes />
+  </StrictMode>,
+);
+```
+
+For another example, replace the import and rendered component with that
+file's default component. The component name is shown in its `export default
+function` line.
